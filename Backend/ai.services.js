@@ -24,7 +24,9 @@ ${code}
     const response = await axios.post(
       'https://api.groq.com/openai/v1/chat/completions',
       {
-        model: 'llama3-70b-8192',
+        // model: 'llama3-70b-8192',
+        model: "llama-3.3-70b-versatile",
+
         messages: [{ role: 'user', content: prompt }],
         temperature: 0.5,
         max_tokens: 1500
@@ -32,6 +34,8 @@ ${code}
       {
         headers: { // uncomment the below line to get api services
         //  'Authorization':`Bearer ${process.env.GROQ_API_KEY}`,
+          'Authorization': 'Bearer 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',
+
           'Content-Type': 'application/json'
         }
       }
